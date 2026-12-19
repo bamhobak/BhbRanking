@@ -22,6 +22,7 @@ update_error.log
 watch_rank.json
 blogid_cache.json
 lowq.json
+postbot_keys.json
 watch_preview.png
 
 # 소스는 이 PC 에만 둔다 — 깃허브 코드 검색에 잡히지 않게(2026-12-19 사용자 결정).
