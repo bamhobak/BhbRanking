@@ -34,3 +34,6 @@ requirements.txt
 .git-backup*
 _*backup*/
 
+
+# 화면 글꼴(Pretendard, OFL) — 빌드에만 넣는다
+fonts/
